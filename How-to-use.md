@@ -83,7 +83,7 @@ And copy `combinatorius.properties` into it.
 `# Define files to be omitted of minification ('.*\.min\.(js|css)$' by default)`<br/>
 `prop.YUI.OmitFilesFromMinificationRegEx = .*\.min\.(js|css)$`<br/>
 
-Combinatorius reads all CSS and JavaScript resources from `prop.css.dir` and `prop.js.dir` directories recursively in alphabetic order. Minified and compressed content sent back to client with all necessary HTTP headers set. Resources corresponding to the regular expression `prop.YUI.OmitFilesFromMinificationRegEx` are not minified.
+Combinatorius reads all CSS and JavaScript resources from `prop.css.dir` and `prop.js.dir` directories recursively in alphabetic order. Minified and compressed content sent back to client with all necessary HTTP headers set. Resources corresponding to the regular expression `prop.YUI.OmitFilesFromMinificationRegEx = .*\.min\.(js|css)$` are not minified.
 
 ## CSS themes support
 
