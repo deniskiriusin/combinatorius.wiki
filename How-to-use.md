@@ -6,7 +6,7 @@ The library is available from the Central Repository and requires two simple ste
     &nbsp;&nbsp;&nbsp;&nbsp;`<version>1.0.58</version>`<br/>
 `</dependency>`<br/>
 
-1) Regster new servlet in `web.xml` to handle `/combo/*` requests.
+1) Register new servlet.
 
 `<servlet>`<br/>
     &nbsp;&nbsp;&nbsp;&nbsp;`<servlet-name>Combinatorius</servlet-name>`<br/>
