@@ -93,7 +93,7 @@ CSS theme represents `prop.themes.dir` sub-directory with one or more CSS resour
 
 ## Transmitting additional resources via URL
 
-It might be useful with rarely used resources that should not be included in to main "assembly" by default.
+It might be useful for testing or with rarely used resources that should not be included in to main assembly by default.
 
 `/combo/&type=js&resources=extra_js/extra1.js,extra_js/extra2.js`
 
