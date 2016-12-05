@@ -19,11 +19,7 @@ The library is available from the Central Repository and requires two simple ste
 
 2) Create `combinatorius.properties` file and place it in the Classpath (@see below).
 
-
-***
-
-
-# In-depth
+## In-depth
 
 With Tomcat it can be achieved by updating `common.loader` in `catalina.properties`. 
 
